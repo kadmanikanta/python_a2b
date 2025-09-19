@@ -1,0 +1,15 @@
+# Core learning libraries
+pandas
+numpy
+matplotlib
+requests
+jupyter
+beautifulsoup4
+pillow
+
+# Optional: Data visualization
+seaborn
+plotly
+
+# Optional: Machine learning basics
+scikit-learn
